@@ -57,7 +57,7 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <p>On first launch iOS asks whether MergeFall2 may track you across other companies' apps and websites. If you allow it, the IDFA can be used to show more relevant ads; if you don't, you still get ads, but they are less personalized. The game works the same either way. You can change this at any time in <b>Settings &gt; Privacy &amp; Security &gt; Tracking</b>.</p>
 
 <h2>4. Anonymous usage statistics (TelemetryDeck)</h2>
-<p>To improve the game, the app sends anonymous usage events to TelemetryDeck. These events cover when a session starts and how long it lasts, the date of first launch, which mode you pick, when a level starts, ends or is left (with stars, moves left and attempt number), Endless game results (score, biggest tile, duration, moves), ad offers, views and rewards, and use of Undo. Events are tied to a random identifier that TelemetryDeck hashes before storing it. They contain no name, email, IDFA or precise location, and they are not used for advertising or to identify you. See the <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy Policy</a>.</p>
+<p>To improve the game, the app sends anonymous usage events to TelemetryDeck. These events cover when a session starts and how long it lasts, the date of first launch, which mode you pick, when a level starts, ends or is left (with stars, moves left and attempt number), Endless game results (score, biggest tile, duration, moves), ad offers, views and rewards, and use of Undo. Each event also carries technical information added by the TelemetryDeck SDK: device model, iOS version, app version, language and region, time zone, screen size and some accessibility settings. Events are linked to the iOS identifier for vendor (IDFV), which the SDK salts and hashes (SHA-256) on your device before sending; TelemetryDeck hashes it again with its own salt on its servers, so the stored value cannot be traced back to your device. Events contain no name, email, IDFA or precise location, are not used for advertising or to track you across apps, and are hosted in the EU. See the <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy Policy</a>.</p>
 
 <h2>5. What we don't do</h2>
 <p>We do not sell your personal data. We do not share data with anyone other than the service providers named above, which process it to provide their services.</p>
@@ -68,7 +68,7 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <h2>7. Retention</h2>
 <ul>
 <li>Game progress on your device: until you delete the app.</li>
-<li>Anonymous usage statistics: kept by TelemetryDeck for as long as needed to analyse how the game is used, and no longer than 24 months.</li>
+<li>Anonymous usage statistics: stored by TelemetryDeck, which does not publish a fixed retention period. We use them only to analyse how the game is played and delete the app's analytics data from TelemetryDeck when we no longer need it, at the latest when the app is discontinued.</li>
 <li>Advertising data: kept by Google according to the Google Privacy Policy.</li>
 </ul>
 
@@ -116,7 +116,7 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <li>Sonsuz mod oyun sonuçları (skor, en büyük taş, süre, hamle sayısı);</li>
 <li>reklam teklifleri, izlenen reklamlar ve verilen ödüller ile Geri al kullanımı.</li>
 </ul>
-<p>Olaylar, TelemetryDeck'in saklamadan önce hash'lediği rastgele bir tanımlayıcıya bağlıdır. Olaylarda ad, e-posta, IDFA veya kesin konum yer almaz; reklam için ya da seni tanımlamak için kullanılmazlar. Ayrıntılar için: <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Gizlilik Politikası</a>.</p>
+<p>Her olaya TelemetryDeck SDK'sı teknik bilgiler de ekler: cihaz modeli, iOS sürümü, uygulama sürümü, dil ve bölge, saat dilimi, ekran boyutu ve bazı erişilebilirlik ayarları. Olaylar, iOS'un uygulama satıcısına özel tanımlayıcısına (IDFV) bağlıdır. SDK bu tanımlayıcıyı göndermeden önce cihazında tuzlayıp SHA-256 ile hash'ler; TelemetryDeck sunucularında kendi tuzuyla bir kez daha hash'ler. Bu yüzden saklanan değerden cihazına geri ulaşılamaz. Olaylarda ad, e-posta, IDFA veya kesin konum yer almaz. Olaylar reklam için ya da seni uygulamalar arasında izlemek için kullanılmaz ve AB'de barındırılır. Ayrıntılar için: <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Gizlilik Politikası</a>.</p>
 
 <h2>5. Yapmadıklarımız</h2>
 <p>Kişisel verilerini satmayız. Verileri, yukarıda adı geçen ve kendi hizmetlerini sunmak için işleyen hizmet sağlayıcılar dışında kimseyle paylaşmayız.</p>
@@ -127,7 +127,7 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <h2>7. Saklama süreleri</h2>
 <ul>
 <li>Cihazındaki oyun ilerlemesi: Uygulamayı silene kadar saklanır.</li>
-<li>Anonim kullanım istatistikleri: Oyunun nasıl kullanıldığını analiz etmek için gerektiği sürece TelemetryDeck'te tutulur, en fazla 24 ay.</li>
+<li>Anonim kullanım istatistikleri: TelemetryDeck'te saklanır; TelemetryDeck sabit bir saklama süresi yayınlamamaktadır. Bu verileri yalnızca oyunun nasıl oynandığını analiz etmek için kullanırız ve artık gerekmediğinde, en geç uygulama yayından kaldırıldığında TelemetryDeck'ten sileriz.</li>
 <li>Reklam verileri: Google tarafından Google Gizlilik Politikası'na göre saklanır.</li>
 </ul>
 
