@@ -36,7 +36,7 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <p>This policy explains what data the Twomerge iPhone app ("the app") handles. The app is made and published by Öznur Kalkar, an individual developer, who is the data controller.</p>
 
 <h2>1. Your progress stays on your device</h2>
-<p>You can play without signing up, and the app does not ask for your name, email or phone number. Your unfinished games, best score, level progress, stars, daily puzzle results and settings are saved on your device and are deleted when you delete the app. If you turn on the streak reminder, your iPhone shows the notification by itself; nothing is sent to us, and you can turn it off in the app's Settings. We only receive game results if you join the leaderboard (section 2) and as anonymous statistics (section 5).</p>
+<p>You can play without signing up, and the app does not ask for your name, email or phone number. Your unfinished games, best score, level progress, stars, daily puzzle results and settings are saved on your device and are deleted when you delete the app. If you turn on the streak reminder, your iPhone shows the notification by itself; nothing is sent to us, and you can turn it off in the app's Settings. We only receive game results if you join the leaderboard (section 2) and as usage statistics under a random ID (section 5).</p>
 
 <h2>2. Leaderboard (optional)</h2>
 <p>If you pick a nickname, you join the public leaderboard for Endless mode. We then store on our own server in Türkiye:</p>
@@ -69,8 +69,15 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <h2>4. App Tracking Transparency</h2>
 <p>After your first finished game, iOS asks whether Twomerge may track you across other companies' apps and websites. If you allow it, the IDFA can be used to show more relevant ads; if you don't, you still get ads, but they are less personalized. The game works the same either way. You can change this at any time in <b>Settings &gt; Privacy &amp; Security &gt; Tracking</b>.</p>
 
-<h2>5. Anonymous usage statistics (TelemetryDeck)</h2>
-<p>To improve the game, the app sends anonymous usage events to TelemetryDeck. In the European Economic Area, the United Kingdom and Switzerland, it does so only if you agree to storing and accessing information on your device in the consent form. These events cover when a session starts and how long it lasts, the date of first launch, which mode you pick, when the tutorial is started, finished or skipped, when a level starts, ends or is left (with stars, moves left and attempt number), when a daily puzzle starts or ends (with stars, moves left and days in a row), Endless game results (score, biggest tile, duration, moves), ad offers, views and rewards, your choice in the consent form, and use of Undo and boosters. Each event also carries technical information added by the TelemetryDeck SDK: device model, iOS version, app version, language and region, time zone, screen size and some accessibility settings. Events are linked to the iOS identifier for vendor (IDFV), which the SDK salts and hashes (SHA-256) on your device before sending; TelemetryDeck hashes it again with its own salt on its servers, so the stored value cannot be traced back to your device. Events contain no name, email, IDFA or precise location, are not used for advertising or to track you across apps, and are hosted in the EU. See the <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy Policy</a>.</p>
+<h2>5. Usage statistics and crash reports (Google Firebase)</h2>
+<p>To improve the game and fix crashes, the app uses three Google Firebase services: Google Analytics, Crashlytics and Remote Config. In the European Economic Area, the United Kingdom and Switzerland, they start only if you agree in the consent form to storing and accessing information on your device and to Google as a partner. In Türkiye (if your iPhone's region or time zone is set to Türkiye), they start only if you agree when the game asks you.</p>
+<ul>
+<li><b>Usage statistics</b> (Google Analytics): when you open the app and for how long, which mode you pick, when the tutorial is started, finished or skipped, when a level or daily puzzle starts, ends or is left (with stars, moves and attempt number or days in a row), Endless game results (score, biggest tile, duration, moves), ad offers, views and rewards, whether ads may be requested after the consent form, and use of Undo and boosters.</li>
+<li><b>Crash reports</b> (Crashlytics): if the app crashes, where in the code it happened, the state of the app and the device at that moment, and the usage events just before it.</li>
+<li><b>Remote settings</b> (Remote Config): the app asks Google for a few settings, for example how often ads may appear. It sends your country, language, time zone, iOS version and app version for this.</li>
+</ul>
+<p>Google also receives technical information such as device model, iOS version, app version and language, and derives an approximate location (such as country and city) from your IP address. The data is linked to random IDs that Firebase creates for this installation of the app. We don't add your name, email, nickname or leaderboard player ID, and these services don't use the IDFA or your precise location. We don't use this data for advertising or to track you across apps.</p>
+<p>If you withdraw your consent in the app's Settings ("Privacy settings" or, in Türkiye, "Share usage statistics"), the app stops sending this data, resets the statistics ID and asks Google to delete the installation ID. Google processes the data for us and may do so on servers outside your country, including in the United States. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>6. What we don't do</h2>
 <p>We do not sell your personal data. We do not share data with anyone other than the service providers named above, which process it to provide their services.</p>
@@ -82,12 +89,14 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <ul>
 <li>Game progress on your device: until you delete the app.</li>
 <li>Leaderboard data: until you delete it, or until the leaderboard is closed. Deleted data can remain in backups for up to 14 days.</li>
-<li>Anonymous usage statistics: stored by TelemetryDeck, which does not publish a fixed retention period. We use them only to analyse how the game is played and delete the app's analytics data from TelemetryDeck when we no longer need it, at the latest when the app is discontinued.</li>
+<li>Usage statistics: Google Analytics deletes the data linked to the random ID after 2 months. Totals that don't point to a single installation are kept longer.</li>
+<li>Crash reports: kept by Crashlytics for 90 days; then Google starts deleting them.</li>
+<li>Firebase installation ID: until you withdraw your consent or we delete it. Google then removes it from its systems within 180 days.</li>
 <li>Advertising data: kept by Google according to the Google Privacy Policy.</li>
 </ul>
 
 <h2>9. Your rights (GDPR and KVKK)</h2>
-<p>Depending on where you live, including under the EU/UK GDPR and Türkiye's Personal Data Protection Law No. 6698 (KVKK), you have the right to: learn whether your data is processed and request information about it; access, correct or delete it; restrict or object to processing; withdraw consent at any time (for example through "Privacy settings" in the app or the iOS Tracking setting); and complain to a data protection authority, such as the Turkish Personal Data Protection Authority (KVKK) or your local EU authority. We hold no name or email, so if you write to us about the leaderboard, include your nickname. For advertising data you can also use Google's tools linked above. To exercise your rights, email <a href="mailto:duomergegame@gmail.com">duomergegame@gmail.com</a>.</p>
+<p>Depending on where you live, including under the EU/UK GDPR and Türkiye's Personal Data Protection Law No. 6698 (KVKK), you have the right to: learn whether your data is processed and request information about it; access, correct or delete it; restrict or object to processing; withdraw consent at any time (for example through "Privacy settings" or "Share usage statistics" in the app's Settings, or the iOS Tracking setting); and complain to a data protection authority, such as the Turkish Personal Data Protection Authority (KVKK) or your local EU authority. We hold no name or email, so if you write to us about the leaderboard, include your nickname. Usage statistics carry only a random ID, so we usually can't tell which ones are yours. For advertising data you can also use Google's tools linked above. To exercise your rights, email <a href="mailto:duomergegame@gmail.com">duomergegame@gmail.com</a>.</p>
 
 <h2>10. Changes</h2>
 <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
@@ -102,7 +111,7 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <p>Bu politika, Twomerge iPhone uygulamasının ("uygulama") hangi verileri işlediğini açıklar. Uygulamayı bireysel geliştirici Öznur Kalkar geliştirip yayınlamaktadır ve veri sorumlusudur.</p>
 
 <h2>1. İlerlemen cihazında kalır</h2>
-<p>Oyunu üye olmadan oynayabilirsin; uygulama adını, e-postanı ya da telefon numaranı istemez. Yarım kalan oyunların, en iyi skorun, seviye ilerlemen, yıldızların, günlük bulmaca sonuçların ve ayarların cihazında saklanır ve uygulamayı sildiğinde silinir. Seri hatırlatmasını açarsan bildirimi telefonun kendisi gösterir; bize hiçbir şey gönderilmez ve hatırlatmayı uygulamanın Ayarlar ekranından kapatabilirsin. Oyun sonuçların bize yalnızca sıralamaya katılırsan (bölüm 2) ve anonim istatistik olarak (bölüm 5) ulaşır.</p>
+<p>Oyunu üye olmadan oynayabilirsin; uygulama adını, e-postanı ya da telefon numaranı istemez. Yarım kalan oyunların, en iyi skorun, seviye ilerlemen, yıldızların, günlük bulmaca sonuçların ve ayarların cihazında saklanır ve uygulamayı sildiğinde silinir. Seri hatırlatmasını açarsan bildirimi telefonun kendisi gösterir; bize hiçbir şey gönderilmez ve hatırlatmayı uygulamanın Ayarlar ekranından kapatabilirsin. Oyun sonuçların bize yalnızca sıralamaya katılırsan (bölüm 2) ve rastgele bir kimlikle tutulan kullanım istatistikleri olarak (bölüm 5) ulaşır.</p>
 
 <h2>2. Sıralama (isteğe bağlı)</h2>
 <p>Bir takma ad seçersen Sonsuz modun herkese açık sıralamasına katılırsın. Bu durumda Türkiye'deki kendi sunucumuzda şunları saklarız:</p>
@@ -135,16 +144,15 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <h2>4. Uygulama İzleme Şeffaflığı (ATT)</h2>
 <p>İlk oyununu bitirdikten sonra iOS, Twomerge uygulamasının seni diğer şirketlerin uygulama ve web sitelerinde izlemesine izin verip vermediğini sorar. İzin verirsen IDFA daha ilgili reklamlar göstermek için kullanılabilir. İzin vermezsen de reklam görürsün, ancak bu reklamlar daha az kişiselleştirilmiştir. Oyun her iki durumda da aynı şekilde çalışır. Bu tercihi istediğin zaman <b>Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme</b> bölümünden değiştirebilirsin.</p>
 
-<h2>5. Anonim kullanım istatistikleri (TelemetryDeck)</h2>
-<p>Oyunu geliştirmek için uygulama, TelemetryDeck'e anonim kullanım olayları gönderir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de bunu yalnızca onay formunda cihazında bilgi saklanmasına ve bu bilgilere erişilmesine izin verirsen yapar. Bu olaylar şunlardır:</p>
+<h2>5. Kullanım istatistikleri ve çökme raporları (Google Firebase)</h2>
+<p>Oyunu geliştirmek ve çökmeleri gidermek için uygulama, Google Firebase'in üç hizmetini kullanır: Google Analytics, Crashlytics ve Remote Config. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de bu hizmetler yalnızca onay formunda cihazında bilgi saklanmasına, bu bilgilere erişilmesine ve iş ortağı olarak Google'a izin verirsen başlar. Türkiye'de (iPhone'unun bölgesi veya saat dilimi Türkiye ise) yalnızca oyun sorduğunda kabul edersen başlar.</p>
 <ul>
-<li>oturumun ne zaman başladığı ve ne kadar sürdüğü, ilk açılış tarihi ve seçilen mod;</li>
-<li>eğitimin başlaması, bitmesi veya geçilmesi; bir seviyenin başlaması, bitmesi veya yarıda bırakılması (yıldız, kalan hamle ve deneme sayısıyla birlikte);</li>
-<li>günlük bulmacanın başlaması veya bitmesi (yıldız, kalan hamle ve üst üste gün sayısıyla birlikte);</li>
-<li>Sonsuz mod oyun sonuçları (skor, en büyük taş, süre, hamle sayısı);</li>
-<li>reklam teklifleri, izlenen reklamlar ve verilen ödüller, onay formundaki tercihin ile Geri al ve güçlendirici kullanımı.</li>
+<li><b>Kullanım istatistikleri</b> (Google Analytics): uygulamayı ne zaman açtığın ve ne kadar kullandığın; seçtiğin mod; eğitimin başlaması, bitmesi veya geçilmesi; bir seviyenin veya günlük bulmacanın başlaması, bitmesi veya yarıda bırakılması (yıldız, hamle ve deneme ya da üst üste gün sayısıyla birlikte); Sonsuz mod oyun sonuçları (skor, en büyük taş, süre, hamle sayısı); reklam teklifleri, izlenen reklamlar ve verilen ödüller; onay formundan sonra reklam istenip istenemeyeceği; Geri al ve güçlendirici kullanımı.</li>
+<li><b>Çökme raporları</b> (Crashlytics): uygulama çökerse hatanın kodun neresinde olduğu, uygulamanın ve cihazın o andaki durumu ve hemen öncesindeki kullanım olayları.</li>
+<li><b>Uzaktan ayarlar</b> (Remote Config): uygulama, reklamların ne sıklıkta çıkabileceği gibi birkaç ayarı Google'dan alır. Bunun için ülkeni, dilini, saat dilimini, iOS sürümünü ve uygulama sürümünü gönderir.</li>
 </ul>
-<p>Her olaya TelemetryDeck SDK'sı teknik bilgiler de ekler: cihaz modeli, iOS sürümü, uygulama sürümü, dil ve bölge, saat dilimi, ekran boyutu ve bazı erişilebilirlik ayarları. Olaylar, iOS'un uygulama satıcısına özel tanımlayıcısına (IDFV) bağlıdır. SDK bu tanımlayıcıyı göndermeden önce cihazında tuzlayıp SHA-256 ile hash'ler; TelemetryDeck sunucularında kendi tuzuyla bir kez daha hash'ler. Bu yüzden saklanan değerden cihazına geri ulaşılamaz. Olaylarda ad, e-posta, IDFA veya kesin konum yer almaz. Olaylar reklam için ya da seni uygulamalar arasında izlemek için kullanılmaz ve AB'de barındırılır. Ayrıntılar için: <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Gizlilik Politikası</a>.</p>
+<p>Google ayrıca cihaz modeli, iOS sürümü, uygulama sürümü ve dil gibi teknik bilgileri alır ve IP adresinden yaklaşık konumunu (ülke ve şehir gibi) çıkarır. Veriler, Firebase'in uygulamanın bu kurulumu için oluşturduğu rastgele kimliklere bağlıdır. Bunlara adını, e-postanı, takma adını veya sıralamadaki oyuncu kimliğini eklemeyiz; bu hizmetler IDFA'yı veya kesin konumunu kullanmaz. Bu verileri reklam için ya da seni uygulamalar arasında izlemek için kullanmayız.</p>
+<p>Uygulamanın Ayarlar ekranından onayını geri çekersen ("Gizlilik ayarları" ya da Türkiye'de "Kullanım istatistiklerini paylaş") uygulama bu verileri göndermeyi bırakır, istatistik kimliğini sıfırlar ve Google'dan kurulum kimliğini silmesini ister. Google bu verileri bizim adımıza işler ve bunu Amerika Birleşik Devletleri dahil, ülken dışındaki sunucularda yapabilir. Ayrıntılar için: <a href="https://firebase.google.com/support/privacy?hl=tr">Firebase'de Gizlilik ve Güvenlik</a> ve <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>.</p>
 
 <h2>6. Yapmadıklarımız</h2>
 <p>Kişisel verilerini satmayız. Verileri, yukarıda adı geçen ve kendi hizmetlerini sunmak için işleyen hizmet sağlayıcılar dışında kimseyle paylaşmayız.</p>
@@ -156,7 +164,9 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <ul>
 <li>Cihazındaki oyun ilerlemesi: Uygulamayı silene kadar saklanır.</li>
 <li>Sıralama verileri: Sen silene veya sıralama kapatılana kadar saklanır. Silinen veriler yedeklerde en fazla 14 gün daha kalabilir.</li>
-<li>Anonim kullanım istatistikleri: TelemetryDeck'te saklanır; TelemetryDeck sabit bir saklama süresi yayınlamamaktadır. Bu verileri yalnızca oyunun nasıl oynandığını analiz etmek için kullanırız ve artık gerekmediğinde, en geç uygulama yayından kaldırıldığında TelemetryDeck'ten sileriz.</li>
+<li>Kullanım istatistikleri: Google Analytics, rastgele kimliğe bağlı verileri 2 ay sonra siler. Tek bir kurulumu göstermeyen toplamlar daha uzun saklanır.</li>
+<li>Çökme raporları: Crashlytics'te 90 gün saklanır; ardından Google silmeye başlar.</li>
+<li>Firebase kurulum kimliği: Sen onayını geri çekene veya biz silene kadar saklanır. Google bundan sonra kimliği 180 gün içinde sistemlerinden kaldırır.</li>
 <li>Reklam verileri: Google tarafından Google Gizlilik Politikası'na göre saklanır.</li>
 </ul>
 
@@ -166,10 +176,10 @@ footer{color:var(--mute);font-size:14px;text-align:center;margin-top:32px}
 <li>verilerinin işlenip işlenmediğini öğrenme ve bilgi talep etme;</li>
 <li>verilerine erişme, düzeltilmesini veya silinmesini isteme;</li>
 <li>işlemenin kısıtlanmasını isteme veya işlemeye itiraz etme;</li>
-<li>onayını istediğin zaman geri çekme (örneğin uygulamadaki "Gizlilik ayarları" ya da iOS İzleme ayarı ile);</li>
+<li>onayını istediğin zaman geri çekme (örneğin uygulamanın Ayarlar ekranındaki "Gizlilik ayarları" veya "Kullanım istatistiklerini paylaş" ya da iOS İzleme ayarı ile);</li>
 <li>Kişisel Verileri Koruma Kurumu'na veya bulunduğun ülkedeki veri koruma otoritesine şikâyette bulunma.</li>
 </ul>
-<p>Elimizde adın veya e-postan bulunmadığından, sıralama hakkında yazarken takma adını da belirt. Reklam verileri için yukarıdaki Google araçlarını da kullanabilirsin. Haklarını kullanmak için <a href="mailto:duomergegame@gmail.com">duomergegame@gmail.com</a> adresine yazabilirsin.</p>
+<p>Elimizde adın veya e-postan bulunmadığından, sıralama hakkında yazarken takma adını da belirt. Kullanım istatistiklerinde yalnızca rastgele bir kimlik bulunduğundan hangilerinin sana ait olduğunu genellikle bilemeyiz. Reklam verileri için yukarıdaki Google araçlarını da kullanabilirsin. Haklarını kullanmak için <a href="mailto:duomergegame@gmail.com">duomergegame@gmail.com</a> adresine yazabilirsin.</p>
 
 <h2>10. Değişiklikler</h2>
 <p>Bu politika değişirse yeni sürümü, güncel yürürlük tarihiyle birlikte bu sayfada yayınlanır.</p>
